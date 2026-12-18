@@ -19,7 +19,7 @@ detektKotlin = "2.0.21"
 foojay = "1.0.0"
 
 # Libraries
-composeBom = "2026.09.00"
+composeBom = "2026.12.00"
 camerax = "1.6.2"
 opencv = "4.14.0"
 opencvDesktop = "4.9.0-0"
